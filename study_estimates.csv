@@ -1,0 +1,5 @@
+model,comparison,gap_reduction,lower_95,upper_95
+primary,within,0.202,0.133,0.279
+primary,across,-0.054,-0.146,0.038
+replication,within,0.252,0.190,0.319
+replication,across,0.124,0.052,0.197
