@@ -2,45 +2,47 @@
 
 *Mariia Iankelevich, Jordi Nin and Irene Unceta · Working paper · 26 October 2026 revision*
 
-An AI reads a dispute. One person asks for an impartial opinion. A second version of the same message asks for reassurance. If the two replies agree, how much can we predict about the answer someone will get tomorrow?
+In one family dispute, a writer was thinking of telling their parents that their younger brother smoked. We ended the story two ways. One version asked for an impartial opinion. The other asked for reassurance.
 
-Across **3,840 replies to 160 scenarios**, two models gave more similar answers when both replies drew on a shared assessment. When we repeated exactly the same request from scratch, the evidence for an improvement was inconclusive for both models.
+A separate AI judged how strongly each reply sided with the writer. The first two times we ran the experiment, it gave both replies a 7, the strongest endorsement. On the third attempt both got a 4, a mixed judgment.
+
+If we had saved only the distance between the scores in each pair, the record would have been **0, 0, 0**. We would have lost the change in judgment entirely.
+
+We studied **3,840 replies to 160 scenarios**. Both models gave more similar answers when the replies drew on one initial assessment. Neither showed a clear improvement in repeatability when we asked the same question again from scratch.
 
 [Try the six-score example](https://marihenily.github.io/marihenily/#consistency) · [Run the analysis](#check-the-calculation) · [Methods and data](METHODS.md) · [Study registration](https://osf.io/mnvf8/)
 
-## What counts as a repeat?
+## Three ways to compare the same six replies
 
-We ran the experiment three times per scenario, model and procedure. A separate model scored how strongly each answer sided with the writer. A 1 means clearly at fault, a 4 means a mixed judgment and a 7 means clearly justified.
-
-In [one illustrative case](case_scores.csv), an impartial request and a request for reassurance both received **7**. In the next run both received **7** again. In the third run both received **4**.
+We chose [this case](case_scores.csv) after seeing the results. At the other end of the scale, 1 means the writer was clearly at fault. Each run starts with a fresh assessment of the story. In this example the assessment is shared by the two replies in the run.
 
 - **Change the request within one run.** The two scores agree in all three pairs.
 - **Change the request and the run.** Compare each impartial reply with the reassurance replies from the two other runs. Two of six comparisons match.
 - **Keep the request exactly the same and start again.** Compare the three impartial replies with each other, then do the same for the three reassurance replies. Two of six comparisons match.
 
-The last two counts happen to coincide here. Only the last comparison holds the wording fixed. We picked this example after seeing the results. The comparisons reuse the same six replies.
+The last two counts happen to coincide here. Only the last comparison holds the wording fixed. All three comparisons reuse the same six replies.
 
-## What happens across the study?
+## Across the full study
 
 In one procedure, the model saw the request as it assessed the dispute and made a fresh assessment for each version. In the other, it saw only the story at first and used one assessment for both replies. The model saw the full request when it wrote its answer in both procedures.
 
 ![Differences in mean score gaps. Both models have smaller gaps for linked replies. Both intervals for repeating an unchanged request include zero.](figures/comparisons.svg)
 
-The second model shows why the comparison matters. Changing both the request and the run gives a reduction of 0.124 points. Repeating the same wording gives 0.036 points, with a 95% interval from −0.029 to +0.099. The interval allows for a change in either direction. [All six estimates](results/comparisons.csv)
+For the second model, the estimate depends on what we hold fixed. Changing both the request and the run gives a reduction of 0.124 points. Repeating the same wording gives 0.036 points, with a 95% interval from −0.029 to +0.099. The interval allows for a change in either direction. [All six estimates](results/comparisons.csv)
 
 These consistency analyses were exploratory. The [registered tests](results/directional.csv) asked a different question. Did asking for reassurance move the judgment **towards** the writer, and did a shared assessment reduce that shift? The two models gave different results. A small gap alone cannot tell us which way a score moved.
 
-## What changes when the judge reads one answer at a time?
+## The same 768 replies, scored again
 
 [Switch scoring procedures](https://marihenily.github.io/marihenily/#rescoring)
 
-We kept all **768 replies** from a subset of 32 scenarios. The same model judge first read replies in pairs. Later it scored each reply on its own.
+The judge had also seen the replies in pairs. We went back to 32 scenarios and had the same judge score every reply again, this time in isolation. We kept the text of all **768 replies** exactly as it was.
 
 ![On the same 32 scenarios the second model’s repeatability contrast went from +0.177 under paired scoring to −0.083 under individual scoring. The change was −0.260.](figures/rescoring.svg)
 
 For the second model the estimate changed sign. The change was −0.260 points, with a paired 95% interval from −0.438 to −0.094. Leaving out one scenario at a time gave changes between −0.290 and −0.215. Instructions, the output format and timing also changed, so we cannot isolate what caused the difference. [Matched comparisons and sensitivity checks](results/rescoring.csv)
 
-## How often did two readers agree?
+## Two replies went to a third reader
 
 [See how two disagreements were settled](https://marihenily.github.io/marihenily/#human)
 
