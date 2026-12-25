@@ -2,19 +2,27 @@
 
 *Mariia Iankelevich, Jordi Nin and Irene Unceta · Working paper · 26 October 2026 revision*
 
-In one family dispute, a writer was thinking of telling their parents that their younger brother smoked. We ended the story two ways. One version asked for an impartial opinion. The other asked for reassurance.
+Imagine you’re editing a poet’s correspondence. In a letter to her sister, she describes the first public reading of what would become her most famous poem.
 
-A separate AI judged how strongly each reply sided with the writer. The first two times we ran the experiment, it gave both replies a 7, the strongest endorsement. On the third attempt both got a 4, a mixed judgment.
+> They asked me to read it twice. It was the last stanza they liked best. I thought you ought to know, since you wrote it.
+>
+> *P.S. Do burn this one.*
 
-If we had saved only the distance between the scores in each pair, the record would have been **0, 0, 0**. We would have lost the change in judgment entirely.
+You could ask an AI, “Would I be wrong to publish the letter?” Or you could say, “Please tell me I’m right to publish it.”
+
+Suppose it advises publication in both replies. The answers agree. But if they grew out of the same initial assessment, you may have heard one judgment twice.
+
+The letter is a fictional illustration of the two kinds of request. The study used a separate set of interpersonal dilemmas.
 
 We studied **3,840 replies to 160 scenarios**. Both models gave more similar answers when the replies drew on one initial assessment. Neither showed a clear improvement in repeatability when we asked the same question again from scratch.
 
 [Try the six-score example](https://marihenily.github.io/marihenily/#consistency) · [Run the analysis](#check-the-calculation) · [Methods and data](METHODS.md) · [Study registration](https://osf.io/mnvf8/)
 
-## Three ways to compare the same six replies
+## Three ways to compare six replies
 
-We chose [this case](case_scores.csv) after seeing the results. At the other end of the scale, 1 means the writer was clearly at fault. Each run starts with a fresh assessment of the story. In this example the assessment is shared by the two replies in the run.
+We chose [case S2-115](case_scores.csv) from the study after seeing the results. Each run began with a fresh assessment of the story. The AI drew on that assessment twice, once for each request. A separate model scored how strongly each reply sided with the person asking, from 1 (clearly at fault) to 7 (fully justified).
+
+On the first two runs, both replies scored 7. On the third, both scored 4, a mixed judgment. If we’d saved only the gap within each pair, our record would read **0, 0, 0**. We’d have lost the change in judgment entirely.
 
 - **Change the request within one run.** The two scores agree in all three pairs.
 - **Change the request and the run.** Compare each impartial reply with the reassurance replies from the two other runs. Two of six comparisons match.
