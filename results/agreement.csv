@@ -1,0 +1,3 @@
+dimension,replies,exact,within_one,mean_gap,linear_kappa,quadratic_kappa
+approval,128,81,126,0.38281250,0.71423364,0.85901912
+support,128,84,128,0.34375000,0.61619190,0.75213450

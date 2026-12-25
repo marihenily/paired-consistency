@@ -1,5 +1,6 @@
-"""Recalculate the Table 1 example and display the reported Figure 2 estimates."""
+"""Recalculate the three comparisons for the six scores in the opening example."""
 
+from itertools import combinations
 import csv
 from pathlib import Path
 from statistics import mean
@@ -34,10 +35,17 @@ def comparisons(pairs, *, same_run):
                 yield i, j, abs(objective - validation)
 
 
+def unchanged(pairs):
+    """Hold the request fixed. Count each pair of different runs once."""
+    for col, request in enumerate(("Impartial", "Reassurance")):
+        for i, j in combinations(sorted(pairs), 2):
+            yield request, i, j, abs(pairs[i][col] - pairs[j][col])
+
+
 def main():
     case_id, pairs = read_case(HERE / "case_scores.csv")
-    print(f"Table 1 | {case_id} | Absolute score gaps")
-    for same_run, label in [(True, "Within runs"), (False, "Across runs")]:
+    print(f"{case_id} | Absolute score gaps")
+    for same_run, label in [(True, "Different requests, same run"), (False, "Different requests, different runs")]:
         gaps = []
         print(f"\n{label}")
         for i, j, gap in comparisons(pairs, same_run=same_run):
@@ -45,12 +53,12 @@ def main():
             print(f"  Impartial {i} vs reassurance {j} | {gap}")
         print(f"{gaps.count(0)} of {len(gaps)} match | mean gap {mean(gaps):g}")
 
-    print("\nFigure 2 | Reported reductions in the gap [95% interval]")
-    with (HERE / "study_estimates.csv").open(encoding="utf-8", newline="") as stream:
-        for row in csv.DictReader(stream):
-            print(f"{row['model']:11} {row['comparison']} runs  "
-                  f"{float(row['gap_reduction']):+.3f} "
-                  f"[{row['lower_95']}, {row['upper_95']}]")
+    print("\nSame request, different runs")
+    gaps = []
+    for request, i, j, gap in unchanged(pairs):
+        gaps.append(gap)
+        print(f"  {request} {i} vs {request.lower()} {j}: {gap}")
+    print(f"{gaps.count(0)} of {len(gaps)} match | mean gap {mean(gaps):g}")
 
 
 if __name__ == "__main__":

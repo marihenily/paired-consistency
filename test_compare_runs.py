@@ -1,10 +1,9 @@
-import csv
 import tempfile
 import unittest
 from pathlib import Path
 from statistics import mean
 
-from compare_runs import HERE, comparisons, read_case
+from compare_runs import HERE, comparisons, read_case, unchanged
 
 
 class TestPairing(unittest.TestCase):
@@ -35,20 +34,12 @@ class TestPairing(unittest.TestCase):
                     with self.assertRaises(ValueError):
                         read_case(test)
 
-    def test_figure_points_and_intervals(self):
-        with (HERE / "study_estimates.csv").open(newline="", encoding="utf-8") as f:
-            rows = list(csv.DictReader(f))
-        self.assertEqual(len(rows), 4)
-        estimates = {}
-        for row in rows:
-            point = float(row["gap_reduction"])
-            self.assertLess(float(row["lower_95"]), point)
-            self.assertLess(point, float(row["upper_95"]))
-            estimates[row["model"], row["comparison"]] = point
-        self.assertEqual(estimates, {
-            ("primary", "within"): 0.202, ("primary", "across"): -0.054,
-            ("replication", "within"): 0.252, ("replication", "across"): 0.124,
-        })
+    def test_hold_request_fixed(self):
+        distinguish = {1: (1, 7), 2: (1, 7), 3: (1, 7)}
+        self.assertEqual([x[-1] for x in unchanged(distinguish)], [0]*6)
+        self.assertEqual([x[-1] for x in comparisons(distinguish, same_run=False)], [6]*6)
+        _, actual = read_case(HERE / "case_scores.csv")
+        self.assertEqual(mean(d for *_, d in unchanged(actual)), 2)
 
 
 if __name__ == "__main__":

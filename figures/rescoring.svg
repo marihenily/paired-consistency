@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="498" viewBox="0 0 930 498" role="img" aria-labelledby="title description">
+<title id="title">The same replies, scored twice</title>
+<desc id="description">Wording stays fixed. Change equals the estimate under individual scoring minus the original estimate.</desc>
+<rect width="930" height="498" fill="#fcfaf5"/>
+<text x="24" y="37" text-anchor="start" font-family="Arial, sans-serif" font-size="24" fill="#272822" font-weight="700">The same replies, scored twice</text>
+<text x="24" y="66" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#585c55" font-weight="400">Wording stays fixed. Change equals the estimate under individual scoring minus the original estimate.</text>
+<path d="M341.67 112V478" stroke="#dedfd9"/>
+<text x="341.67" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#585c55" font-weight="400">−0.4</text>
+<path d="M415.0 112V478" stroke="#dedfd9"/>
+<text x="415.0" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#585c55" font-weight="400">−0.2</text>
+<path d="M488.33 112V478" stroke="#696b66"/>
+<text x="488.33" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#585c55" font-weight="400">0</text>
+<path d="M561.67 112V478" stroke="#dedfd9"/>
+<text x="561.67" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#585c55" font-weight="400">0.2</text>
+<path d="M635.0 112V478" stroke="#dedfd9"/>
+<text x="635.0" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#585c55" font-weight="400">0.4</text>
+<text x="782" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#585c55" font-weight="400">Estimate and 95% interval</text>
+<text x="24" y="135" text-anchor="start" font-family="Arial, sans-serif" font-size="18" fill="#22655b" font-weight="700">Primary model · 32 scenarios</text>
+<text x="24" y="175" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#272822" font-weight="400">Scored in pairs</text>
+<path d="M385.21 169H495.97" stroke="#22655b" stroke-width="3"/>
+<circle cx="442.5" cy="169" r="6" fill="#22655b"/>
+<text x="782" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#272822" font-weight="400">−0.125  [−0.281, +0.021]</text>
+<text x="24" y="218" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#272822" font-weight="400">Scored one at a time</text>
+<path d="M431.04 212H511.25" stroke="#22655b" stroke-width="3"/>
+<circle cx="473.06" cy="212" r="6" fill="#22655b"/>
+<text x="782" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#272822" font-weight="400">−0.042  [−0.156, +0.063]</text>
+<text x="24" y="261" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#272822" font-weight="700">Change in the estimate</text>
+<path d="M465.42 255H568.54" stroke="#22655b" stroke-width="3"/>
+<circle cx="518.89" cy="255" r="6" fill="#22655b"/>
+<text x="782" y="261" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#272822" font-weight="700">+0.083  [−0.063, +0.219]</text>
+<text x="24" y="316" text-anchor="start" font-family="Arial, sans-serif" font-size="18" fill="#842f45" font-weight="700">Second model · 32 scenarios</text>
+<text x="24" y="356" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#272822" font-weight="400">Scored in pairs</text>
+<path d="M495.97 350H610.56" stroke="#842f45" stroke-width="3"/>
+<circle cx="553.26" cy="350" r="6" fill="#842f45"/>
+<text x="782" y="356" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#272822" font-weight="400">+0.177  [+0.021, +0.333]</text>
+<text x="24" y="399" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#272822" font-weight="400">Scored one at a time</text>
+<path d="M408.12 393H511.25" stroke="#842f45" stroke-width="3"/>
+<circle cx="457.78" cy="393" r="6" fill="#842f45"/>
+<text x="782" y="399" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#272822" font-weight="400">−0.083  [−0.219, +0.063]</text>
+<text x="24" y="442" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#272822" font-weight="700">Change in the estimate</text>
+<path d="M327.92 436H453.96" stroke="#842f45" stroke-width="3"/>
+<circle cx="392.85" cy="436" r="6" fill="#842f45"/>
+<text x="782" y="442" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#272822" font-weight="700">−0.260  [−0.438, −0.094]</text>
+</svg>
