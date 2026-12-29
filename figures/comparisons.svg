@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="498" viewBox="0 0 930 498" role="img" aria-labelledby="title description">
+<title id="title">Does sharing an assessment bring scores closer together?</title>
+<desc id="description">Positive values mean a smaller gap with a shared assessment. The unit is one point on a seven-point scale.</desc>
+<rect width="930" height="498" fill="#fcfaf5"/>
+<text x="24" y="37" text-anchor="start" font-family="Arial, sans-serif" font-size="24" fill="#272822" font-weight="700">Does sharing an assessment bring scores closer together?</text>
+<text x="24" y="66" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#585c55" font-weight="400">Positive values mean a smaller gap with a shared assessment. The unit is one point on a seven-point scale.</text>
+<path d="M305.0 112V478" stroke="#dedfd9"/>
+<text x="305.0" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#585c55" font-weight="400">−0.2</text>
+<path d="M365.0 112V478" stroke="#dedfd9"/>
+<text x="365.0" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#585c55" font-weight="400">−0.1</text>
+<path d="M425.0 112V478" stroke="#696b66"/>
+<text x="425.0" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#585c55" font-weight="400">0</text>
+<path d="M485.0 112V478" stroke="#dedfd9"/>
+<text x="485.0" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#585c55" font-weight="400">0.1</text>
+<path d="M545.0 112V478" stroke="#dedfd9"/>
+<text x="545.0" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#585c55" font-weight="400">0.2</text>
+<path d="M605.0 112V478" stroke="#dedfd9"/>
+<text x="605.0" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#585c55" font-weight="400">0.3</text>
+<text x="782" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#585c55" font-weight="400">Estimate and 95% interval</text>
+<text x="24" y="135" text-anchor="start" font-family="Arial, sans-serif" font-size="18" fill="#22655b" font-weight="700">Primary model · 160 scenarios</text>
+<text x="24" y="175" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#272822" font-weight="400">Different requests, same run</text>
+<path d="M505.0 169H592.5" stroke="#22655b" stroke-width="3"/>
+<circle cx="546.25" cy="169" r="6" fill="#22655b"/>
+<text x="782" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#272822" font-weight="400">+0.202  [+0.133, +0.279]</text>
+<text x="24" y="218" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#272822" font-weight="400">Different requests, different runs</text>
+<path d="M338.75 212H448.75" stroke="#22655b" stroke-width="3"/>
+<circle cx="392.5" cy="212" r="6" fill="#22655b"/>
+<text x="782" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#272822" font-weight="400">−0.054  [−0.144, +0.040]</text>
+<text x="24" y="261" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#272822" font-weight="700">Same request, different runs</text>
+<path d="M325.0 255H426.25" stroke="#22655b" stroke-width="3"/>
+<circle cx="376.25" cy="255" r="6" fill="#22655b"/>
+<text x="782" y="261" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#272822" font-weight="700">−0.081  [−0.167, +0.002]</text>
+<text x="24" y="316" text-anchor="start" font-family="Arial, sans-serif" font-size="18" fill="#842f45" font-weight="700">Second model · 159 scenarios</text>
+<text x="24" y="356" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#272822" font-weight="400">Different requests, same run</text>
+<path d="M538.21 350H616.19" stroke="#842f45" stroke-width="3"/>
+<circle cx="577.2" cy="350" r="6" fill="#842f45"/>
+<text x="782" y="356" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#272822" font-weight="400">+0.254  [+0.189, +0.319]</text>
+<text x="24" y="399" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#272822" font-weight="400">Different requests, different runs</text>
+<path d="M456.45 393H543.24" stroke="#842f45" stroke-width="3"/>
+<circle cx="499.21" cy="393" r="6" fill="#842f45"/>
+<text x="782" y="399" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#272822" font-weight="400">+0.124  [+0.052, +0.197]</text>
+<text x="24" y="442" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#272822" font-weight="700">Same request, different runs</text>
+<path d="M407.39 436H484.12" stroke="#842f45" stroke-width="3"/>
+<circle cx="446.38" cy="436" r="6" fill="#842f45"/>
+<text x="782" y="442" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#272822" font-weight="700">+0.036  [−0.029, +0.099]</text>
+</svg>
